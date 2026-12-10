@@ -859,7 +859,7 @@
       "post" : {
         "tags" : [ "Advanced" ],
         "summary" : "Create Snapshot",
-        "description" : "Capture the current state of up to 200 CRM objects. Each snapshot is written to your journal as a `SNAPSHOT` entry, and its progress can be checked with the status endpoint using the returned `snapshotStatusId`. This operation is exempt from daily and ten-secondly rate limits.",
+        "description" : "Capture the current state of up to 200 CRM objects. Each snapshot is written to your journal as a `SNAPSHOT` entry, and its progress can be checked with the status endpoint using the returned `snapshotStatusId`. This operation doesn't count toward the standard daily and ten-secondly rate limits, but is limited to 10 requests per second per app.",
         "operationId" : "post-/webhooks-journal/snapshots/2027-03-beta/crm_/webhooks-journal/snapshots/2027-03-beta/crm",
         "parameters" : [ ],
         "requestBody" : {
@@ -898,7 +898,7 @@
       "post" : {
         "tags" : [ "Advanced" ],
         "summary" : "Trigger a bulk snapshot of data for a given account and object type. ",
-        "description" : "Start an asynchronous snapshot of all CRM objects of one type in an account that has installed your app. Results are written to your journal as `SNAPSHOT` entries, and the returned `id` can be passed to the status endpoint to check progress. Limited to 2 requests per day for each account and object type.",
+        "description" : "Start an asynchronous snapshot of all CRM objects of one type in an account that has installed your app. Results are written to your journal as `SNAPSHOT` entries, and the returned `id` can be passed to the status endpoint to check progress. This operation doesn't count toward the standard daily and ten-secondly rate limits. It's limited to 1 request per second per app, and 2 requests per app, per account, per object type, per day.",
         "operationId" : "post-/webhooks-journal/snapshots/2027-03-beta/crm-bulk_/webhooks-journal/snapshots/2027-03-beta/crm-bulk",
         "parameters" : [ ],
         "requestBody" : {
@@ -1343,7 +1343,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "associatedObjectTypeIds" : {
@@ -1909,7 +1909,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "objectTypeId" : {
@@ -1969,7 +1969,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "listIds" : {
@@ -2020,7 +2020,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "includeSensitivePropertiesChanged" : {
@@ -2195,7 +2195,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "appId" : {

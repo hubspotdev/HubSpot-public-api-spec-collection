@@ -859,7 +859,7 @@
       "post" : {
         "tags" : [ "Advanced" ],
         "summary" : "Create Snapshot",
-        "description" : "Capture the current state of up to 200 CRM objects. Each snapshot is written to your journal as a `SNAPSHOT` entry, and its progress can be checked with the status endpoint using the returned `snapshotStatusId`. This operation is exempt from daily and ten-secondly rate limits.",
+        "description" : "Capture the current state of up to 200 CRM objects. Each snapshot is written to your journal as a `SNAPSHOT` entry, and its progress can be checked with the status endpoint using the returned `snapshotStatusId`. This operation doesn't count toward the standard daily and ten-secondly rate limits, but is limited to 10 requests per second per app.",
         "operationId" : "post-/webhooks-journal/snapshots/2026-03/crm",
         "parameters" : [ ],
         "requestBody" : {
@@ -1304,7 +1304,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "associatedObjectTypeIds" : {
@@ -1805,7 +1805,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "objectTypeId" : {
@@ -1865,7 +1865,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "listIds" : {
@@ -1916,7 +1916,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "objectIds" : {
@@ -2085,7 +2085,7 @@
             "items" : {
               "type" : "string",
               "example" : null,
-              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
+              "enum" : [ "CREATE", "UPDATE", "DELETE", "MERGE", "RESTORE", "MERGE_REVERT", "ASSOCIATION_ADDED", "ASSOCIATION_REMOVED", "SNAPSHOT", "APP_INSTALL", "APP_UNINSTALL", "ADDED_TO_LIST", "REMOVED_FROM_LIST", "GDPR_DELETE" ]
             }
           },
           "appId" : {
