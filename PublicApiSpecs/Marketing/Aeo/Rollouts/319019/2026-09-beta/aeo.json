@@ -24,11 +24,13 @@
     "/marketing/aeo/2026-09-beta/groups" : {
       "get" : {
         "tags" : [ "Basic" ],
+        "summary" : "List groups",
+        "description" : "Retrieve a list of groups within the specified business unit. This endpoint allows you to paginate through the results using a cursor-based pagination system. It is useful for fetching groups in a structured manner, especially when dealing with a large number of groups.",
         "operationId" : "get-/marketing/aeo/2026-09-beta/groups_/marketing/aeo/2026-09-beta/groups",
         "parameters" : [ {
           "name" : "after",
           "in" : "query",
-          "description" : "The paging cursor token of the last successfully read resource will be returned as the `paging.next.after` JSON property of a paged response containing more results.",
+          "description" : "The paging cursor token of the last successfully read resource, used for pagination.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -39,7 +41,7 @@
         }, {
           "name" : "businessUnitId",
           "in" : "query",
-          "description" : "",
+          "description" : "The identifier of the business unit to filter groups by. Defaults to '0'.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -94,7 +96,7 @@
         "parameters" : [ {
           "name" : "runUuid",
           "in" : "path",
-          "description" : "",
+          "description" : "The unique identifier of the prompt run to retrieve.",
           "required" : true,
           "style" : "simple",
           "explode" : false,
@@ -131,7 +133,7 @@
       "get" : {
         "tags" : [ "Basic" ],
         "summary" : "List prompts",
-        "description" : "Retrieve a list of prompts from the AnswerEngineVisibilityPublicApi. This endpoint allows you to filter and sort prompts based on various criteria, such as creation date and business unit. Use this endpoint to manage and view prompts efficiently.",
+        "description" : "Retrieve a list of prompts from the AnswerEngineVisibilityPublicApi. This endpoint allows you to filter and sort prompts based on various criteria such as creation date, associated business unit, and language. It supports pagination to help manage large sets of results.",
         "operationId" : "get-/marketing/aeo/2026-09-beta/prompts",
         "parameters" : [ {
           "name" : "after",
@@ -147,7 +149,7 @@
         }, {
           "name" : "businessUnitId",
           "in" : "query",
-          "description" : "",
+          "description" : "The identifier for the business unit. Defaults to '0'.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -159,7 +161,7 @@
         }, {
           "name" : "createdAfter",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter prompts created after this date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -170,7 +172,7 @@
         }, {
           "name" : "createdAt",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter prompts by their creation date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -181,7 +183,7 @@
         }, {
           "name" : "createdBefore",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter prompts created before this date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -192,7 +194,7 @@
         }, {
           "name" : "groupFilterMode",
           "in" : "query",
-          "description" : "",
+          "description" : "The mode to filter groups.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -203,7 +205,7 @@
         }, {
           "name" : "groupId",
           "in" : "query",
-          "description" : "",
+          "description" : "A list of group IDs to filter the prompts.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -218,6 +220,7 @@
         }, {
           "name" : "language",
           "in" : "query",
+          "description" : "A list of languages to filter the prompts.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -244,7 +247,7 @@
         }, {
           "name" : "productId",
           "in" : "query",
-          "description" : "",
+          "description" : "A list of product IDs to filter the prompts.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -259,7 +262,7 @@
         }, {
           "name" : "sort",
           "in" : "query",
-          "description" : "",
+          "description" : "The field by which to sort the results.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -296,12 +299,12 @@
       "get" : {
         "tags" : [ "Basic" ],
         "summary" : "Retrieve prompt",
-        "description" : "Retrieve detailed information about a specific prompt, including its visibility settings, using the prompt's unique identifier. This endpoint is useful for obtaining insights into a prompt's configuration and its associated data within the specified date range.",
+        "description" : "Retrieve detailed information about a specific prompt, including its visibility, by using the prompt's unique identifier. This endpoint is useful for obtaining prompt details within a specified date range.",
         "operationId" : "get-/marketing/aeo/2026-09-beta/prompts/{promptId}",
         "parameters" : [ {
           "name" : "promptId",
           "in" : "path",
-          "description" : "",
+          "description" : "The unique identifier of the prompt to retrieve.",
           "required" : true,
           "style" : "simple",
           "explode" : false,
@@ -312,7 +315,7 @@
         }, {
           "name" : "endDate",
           "in" : "query",
-          "description" : "",
+          "description" : "The end date for filtering the prompt's visibility data. Should be in a valid date format.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -323,7 +326,7 @@
         }, {
           "name" : "startDate",
           "in" : "query",
-          "description" : "",
+          "description" : "The start date for filtering the prompt's visibility data. Should be in a valid date format.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -360,12 +363,12 @@
       "get" : {
         "tags" : [ "Basic" ],
         "summary" : "List prompt runs",
-        "description" : "Retrieve a list of runs for a specific prompt in the Answer Engine Visibility API. This endpoint allows you to filter runs based on creation dates and paginate through results. Useful for tracking the execution history of a specific prompt.",
+        "description" : "Retrieve a list of runs for a specific prompt in the AnswerEngineVisibilityPublicApi. This endpoint allows you to filter runs based on creation dates and manage pagination through query parameters. Useful for tracking and analyzing the execution history of a particular prompt.",
         "operationId" : "get-/marketing/aeo/2026-09-beta/prompts/{promptId}/runs",
         "parameters" : [ {
           "name" : "promptId",
           "in" : "path",
-          "description" : "",
+          "description" : "The unique identifier of the prompt for which to retrieve runs.",
           "required" : true,
           "style" : "simple",
           "explode" : false,
@@ -387,7 +390,7 @@
         }, {
           "name" : "createdAfter",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter runs created after the specified date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -398,7 +401,7 @@
         }, {
           "name" : "createdAt",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter runs by the exact creation date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -409,7 +412,7 @@
         }, {
           "name" : "createdBefore",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter runs created before the specified date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -458,7 +461,7 @@
       "get" : {
         "tags" : [ "Basic" ],
         "summary" : "List recommendations",
-        "description" : "Retrieve a list of recommendations from the AnswerEngineVisibilityPublicApi. This endpoint allows users to filter and sort recommendations based on various criteria such as prompt ID, status, and recommendation type. It supports pagination and sorting to efficiently manage large sets of data.",
+        "description" : "Retrieve a list of recommendations from the AnswerEngineVisibilityPublicApi. This endpoint allows you to filter and sort recommendations based on various criteria such as prompt ID, status, and recommendation type. It supports pagination to manage large sets of data.",
         "operationId" : "get-/marketing/aeo/2026-09-beta/recommendations",
         "parameters" : [ {
           "name" : "after",
@@ -474,7 +477,7 @@
         }, {
           "name" : "createdAfter",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations created after a specific date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -485,7 +488,7 @@
         }, {
           "name" : "createdAt",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations by their creation date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -496,7 +499,7 @@
         }, {
           "name" : "createdBefore",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations created before a specific date.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -519,7 +522,7 @@
         }, {
           "name" : "promptId",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations by a specific prompt ID.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -530,7 +533,7 @@
         }, {
           "name" : "recommendationType",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations by their type.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -541,7 +544,7 @@
         }, {
           "name" : "sort",
           "in" : "query",
-          "description" : "",
+          "description" : "Specify the sorting order of the recommendations.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -552,7 +555,7 @@
         }, {
           "name" : "status",
           "in" : "query",
-          "description" : "",
+          "description" : "Filter recommendations by their status.",
           "required" : false,
           "style" : "form",
           "explode" : true,
@@ -594,7 +597,7 @@
         "parameters" : [ {
           "name" : "recommendationId",
           "in" : "path",
-          "description" : "",
+          "description" : "The unique identifier of the recommendation to retrieve.",
           "required" : true,
           "style" : "simple",
           "explode" : false,
@@ -639,6 +642,7 @@
           },
           "results" : {
             "type" : "array",
+            "description" : "An array of PublicGroup objects, each representing a group with its associated details.",
             "example" : null,
             "items" : {
               "$ref" : "#/components/schemas/PublicGroup"
@@ -859,10 +863,12 @@
         "properties" : {
           "id" : {
             "type" : "string",
+            "description" : "The unique identifier for the group, represented as a string.",
             "example" : null
           },
           "languages" : {
             "type" : "array",
+            "description" : "An array of strings representing the languages supported by the group.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -871,6 +877,7 @@
           },
           "name" : {
             "type" : "string",
+            "description" : "The name of the group, represented as a string.",
             "example" : null
           }
         },
@@ -882,7 +889,7 @@
         "properties" : {
           "aiAssistants" : {
             "type" : "array",
-            "description" : "An array of AI assistants associated with the prompt.",
+            "description" : "An array of AI assistants associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -891,22 +898,23 @@
           },
           "businessUnitId" : {
             "type" : "string",
-            "description" : "The identifier for the business unit associated with the prompt.",
+            "description" : "The identifier for the business unit related to this prompt.",
             "example" : null
           },
           "buyingJourneyPhase" : {
             "type" : "string",
-            "description" : "The phase of the buying journey that the prompt is associated with.",
+            "description" : "The phase of the buying journey that this prompt is associated with.",
             "example" : null
           },
           "createdAt" : {
             "type" : "string",
-            "description" : "The date and time when the prompt was created, in ISO 8601 format.",
+            "description" : "The date and time when this prompt was created, in ISO 8601 format.",
             "format" : "date-time",
             "example" : null
           },
           "groupIds" : {
             "type" : "array",
+            "description" : "An array of group identifiers that categorize this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -915,6 +923,7 @@
           },
           "icpIds" : {
             "type" : "array",
+            "description" : "An array of ideal customer profile (ICP) identifiers linked to this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -923,7 +932,7 @@
           },
           "id" : {
             "type" : "string",
-            "description" : "The unique identifier for the public prompt.",
+            "description" : "The unique identifier for this prompt.",
             "example" : null
           },
           "language" : {
@@ -933,6 +942,7 @@
           },
           "productIds" : {
             "type" : "array",
+            "description" : "An array of product identifiers that are associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -941,7 +951,7 @@
           },
           "prompt" : {
             "type" : "string",
-            "description" : "The text content of the prompt.",
+            "description" : "The text or content of the prompt that is used for generating responses.",
             "example" : null
           }
         },
@@ -1101,7 +1111,7 @@
         "properties" : {
           "aiAssistants" : {
             "type" : "array",
-            "description" : "An array of AI assistants associated with the prompt.",
+            "description" : "An array of AI assistants associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -1110,22 +1120,23 @@
           },
           "businessUnitId" : {
             "type" : "string",
-            "description" : "The identifier for the business unit associated with the prompt.",
+            "description" : "The identifier for the business unit associated with this prompt.",
             "example" : null
           },
           "buyingJourneyPhase" : {
             "type" : "string",
-            "description" : "The phase of the buying journey that the prompt is associated with.",
+            "description" : "The phase of the buying journey that this prompt is associated with.",
             "example" : null
           },
           "createdAt" : {
             "type" : "string",
-            "description" : "The date and time when the prompt was created, in ISO 8601 format.",
+            "description" : "The date and time when this prompt was created, in ISO 8601 format.",
             "format" : "date-time",
             "example" : null
           },
           "groupIds" : {
             "type" : "array",
+            "description" : "An array of group identifiers associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -1134,6 +1145,7 @@
           },
           "icpIds" : {
             "type" : "array",
+            "description" : "An array of ideal customer profile identifiers associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -1142,7 +1154,7 @@
           },
           "id" : {
             "type" : "string",
-            "description" : "The unique identifier for the prompt.",
+            "description" : "The unique identifier for this prompt.",
             "example" : null
           },
           "language" : {
@@ -1152,6 +1164,7 @@
           },
           "productIds" : {
             "type" : "array",
+            "description" : "An array of product identifiers associated with this prompt.",
             "example" : null,
             "items" : {
               "type" : "string",
@@ -1165,7 +1178,7 @@
           },
           "visibility" : {
             "type" : "string",
-            "description" : "An object representing the visibility settings of the prompt.",
+            "description" : "The visibility setting for this prompt.",
             "example" : null
           }
         },
