@@ -30,7 +30,7 @@
     "/crm/objects/2025-09/quotes" : {
       "get" : {
         "tags" : [ "Basic" ],
-        "summary" : "List",
+        "summary" : "Retrieve quotes",
         "description" : "Read a page of quotes. Control what is returned via the `properties` query param.",
         "operationId" : "get-/crm/objects/2025-09/quotes_getPage",
         "parameters" : [ {
@@ -139,7 +139,7 @@
       },
       "post" : {
         "tags" : [ "Basic" ],
-        "summary" : "Create",
+        "summary" : "Create quote",
         "description" : "Create a quote with the given properties and return a copy of the object, including the ID. Documentation and examples for creating standard quotes is provided.",
         "operationId" : "post-/crm/objects/2025-09/quotes_create",
         "parameters" : [ ],
@@ -191,7 +191,7 @@
     "/crm/objects/2025-09/quotes/batch/archive" : {
       "post" : {
         "tags" : [ "Batch" ],
-        "summary" : "Archive a batch of quotes by ID",
+        "summary" : "Batch delete quotes",
         "description" : "Archive multiple quotes by their IDs in a single request, effectively moving them to the recycling bin.",
         "operationId" : "post-/crm/objects/2025-09/quotes/batch/archive_archive",
         "parameters" : [ ],
@@ -225,7 +225,7 @@
     "/crm/objects/2025-09/quotes/batch/create" : {
       "post" : {
         "tags" : [ "Batch" ],
-        "summary" : "Create a batch of quotes",
+        "summary" : "Batch create quotes",
         "description" : "Create multiple quotes in a single request by providing a batch of quote objects, each with its own properties and optional associations.",
         "operationId" : "post-/crm/objects/2025-09/quotes/batch/create_create",
         "parameters" : [ ],
@@ -277,7 +277,7 @@
     "/crm/objects/2025-09/quotes/batch/read" : {
       "post" : {
         "tags" : [ "Batch" ],
-        "summary" : "Read a batch of quotes by internal ID, or unique property values",
+        "summary" : "Batch retrieve quotes",
         "description" : "Retrieve records by record ID or include the `idProperty` parameter to retrieve records by a custom unique value property. ",
         "operationId" : "post-/crm/objects/2025-09/quotes/batch/read_read",
         "parameters" : [ {
@@ -341,7 +341,7 @@
     "/crm/objects/2025-09/quotes/batch/update" : {
       "post" : {
         "tags" : [ "Batch" ],
-        "summary" : "Update a batch of quotes by internal ID, or unique property values",
+        "summary" : "Batch update quotes",
         "description" : "Update multiple quotes using their internal IDs or unique property values. This endpoint allows batch processing of quote updates, ensuring efficient management of multiple records in a single request.",
         "operationId" : "post-/crm/objects/2025-09/quotes/batch/update_update",
         "parameters" : [ ],
@@ -393,7 +393,7 @@
     "/crm/objects/2025-09/quotes/batch/upsert" : {
       "post" : {
         "tags" : [ "Batch" ],
-        "summary" : "Create or update a batch of quotes by unique property values",
+        "summary" : "Upsert quotes",
         "description" : "Create or update records identified by a unique property value as specified by the `idProperty` query param. `idProperty` query param refers to a property whose values are unique for the object.",
         "operationId" : "post-/crm/objects/2025-09/quotes/batch/upsert_upsert",
         "parameters" : [ ],
@@ -445,7 +445,7 @@
     "/crm/objects/2025-09/quotes/search" : {
       "post" : {
         "tags" : [ "Search" ],
-        "summary" : "Search for quotes using specified criteria.",
+        "summary" : "Search quotes",
         "description" : "Execute a search for quotes based on the criteria defined in the request body, such as filters, properties, and sorting options. This endpoint allows for detailed querying of quote records to retrieve specific data sets.",
         "operationId" : "post-/crm/objects/2025-09/quotes/search_doSearch",
         "parameters" : [ ],
@@ -487,7 +487,7 @@
     "/crm/objects/2025-09/quotes/{quoteId}" : {
       "get" : {
         "tags" : [ "Basic" ],
-        "summary" : "Read",
+        "summary" : "Retrieve quote",
         "description" : "Read an Object identified by `{quoteId}`. `{quoteId}` refers to the internal object ID by default, or optionally any unique property value as specified by the `idProperty` query param.  Control what is returned via the `properties` query param.",
         "operationId" : "get-/crm/objects/2025-09/quotes/{quoteId}_getById",
         "parameters" : [ {
@@ -592,7 +592,7 @@
       },
       "delete" : {
         "tags" : [ "Basic" ],
-        "summary" : "Archive",
+        "summary" : "Delete quote",
         "description" : "Move an Object identified by `{quoteId}` to the recycling bin.",
         "operationId" : "delete-/crm/objects/2025-09/quotes/{quoteId}_archive",
         "parameters" : [ {
@@ -622,7 +622,7 @@
       },
       "patch" : {
         "tags" : [ "Basic" ],
-        "summary" : "Update",
+        "summary" : "Update quote",
         "description" : "Perform a partial update of an Object identified by `{quoteId}`or optionally a unique property value as specified by the `idProperty` query param. `{quoteId}` refers to the internal object ID by default, and the `idProperty` query param refers to a property whose values are unique for the object. Provided property values will be overwritten. Read-only and non-existent properties will result in an error. Properties values can be cleared by passing an empty string.",
         "operationId" : "patch-/crm/objects/2025-09/quotes/{quoteId}_update",
         "parameters" : [ {
@@ -1489,10 +1489,7 @@
           "oauth2" : [ "crm.objects.products.read" ]
         }, {
           "oauth2" : [ "oauth" ]
-        } ],
-        "x-hubspot-user-level-auth" : {
-          "internalOnly" : true
-        }
+        } ]
       }
     }
   },
