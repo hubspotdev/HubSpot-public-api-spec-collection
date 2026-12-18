@@ -28,7 +28,7 @@
           "144923"
         ],
         "specPath": "PublicApiSpecs/Account/Account Info/Rollouts/318954/2026-09/accountInfo.json",
-        "blobSha": "8c07112d26d9492b692f9f4a7797f196e81a0a6c",
+        "blobSha": "cac5a5f38485302a5908a13640bd47b9518a7bb1",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Account/Account%20Info/Rollouts/318954/2026-09/accountInfo.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -55,7 +55,7 @@
         "rollout": "144923",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Account/Audit Logs/Rollouts/144923/2026-09/auditLogs.json",
-        "blobSha": "4be9f2f4d8dd9ccf2c4339cf0dbff1b7325bd06f",
+        "blobSha": "dd7df3c13762430d65677a2286535723b8c35757",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Account/Audit%20Logs/Rollouts/144923/2026-09/auditLogs.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -109,7 +109,7 @@
         "rollout": "148901",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Automation/Actions V4/Rollouts/148901/2026-09/actionsV4.json",
-        "blobSha": "8439a41ac548285b212ec57ea5d5d18997e2e96d",
+        "blobSha": "58a0de961b181f0a63f3fd23056b55d13cae0cbd",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Automation/Actions%20V4/Rollouts/148901/2026-09/actionsV4.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -136,7 +136,7 @@
         "rollout": "144908",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Automation/Automation V4/Rollouts/144908/v4/automationV4.json",
-        "blobSha": "c48708c5c12ccefb6adff6543bc99e66ed55936a",
+        "blobSha": "ef3b4c887e21ed8f226733ba398fd881497359f7",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Automation/Automation%20V4/Rollouts/144908/v4/automationV4.json",
         "curatedCollectionPath": "blicApiSpecs/Automation/Automation V4/Rollouts/144908/v4/Collection Directory_Automation Workflows API /Automation - V4 Workflows API Collection.json",
         "curatedCollectionUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/blicApiSpecs/Automation/Automation%20V4/Rollouts/144908/v4/Collection%20Directory_Automation%20Workflows%20API%20/Automation%20-%20V4%20Workflows%20API%20Collection.json"
@@ -165,7 +165,7 @@
           "177891"
         ],
         "specPath": "PublicApiSpecs/Automation/Sequences/Rollouts/321890/2026-09/sequences.json",
-        "blobSha": "554ed951c4a49ffdfbf7428c724aeb78deae9879",
+        "blobSha": "ad9c2e2c43cf18aa1ac98911e8dbb8e1ff8084fd",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Automation/Sequences/Rollouts/321890/2026-09/sequences.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -219,7 +219,7 @@
         "rollout": "635",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Authors/Rollouts/635/2026-09/authors.json",
-        "blobSha": "7a550c5dccdd831d48814b57f852fb6189e0a0a2",
+        "blobSha": "9eb8cf4494b6963d124345c0b7037625f38e6a52",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Authors/Rollouts/635/2026-09/authors.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -273,7 +273,7 @@
         "rollout": "144888",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Cms Content Audit/Rollouts/144888/2026-09/cmsContentAudit.json",
-        "blobSha": "ce9a8e82b37f58b8e7a9d838c429e08b14a0bb9c",
+        "blobSha": "195efc52fab48a16abcd94d6f0ce0e62c4944acd",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Cms%20Content%20Audit/Rollouts/144888/2026-09/cmsContentAudit.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -327,7 +327,7 @@
         "rollout": "243927",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Hubdb/Rollouts/243927/2026-09/hubdb.json",
-        "blobSha": "786dbc97804f804f388127b6939cbc3f755b3f18",
+        "blobSha": "1c84e50cc303e2d3ea3d53bf5b0379d9a0e1097a",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Hubdb/Rollouts/243927/2026-09/hubdb.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -354,7 +354,7 @@
         "rollout": "787",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Media Bridge/Rollouts/787/2026-09/mediaBridge.json",
-        "blobSha": "9ebb9b2bbe20ba6006ffe3d6d766785af2dac403",
+        "blobSha": "3f79f6ebdf8062bb23e85f4126548f45c43054b2",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Media%20Bridge/Rollouts/787/2026-09/mediaBridge.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -381,7 +381,7 @@
         "rollout": "59888",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Pages/Rollouts/59888/2026-09/pages.json",
-        "blobSha": "f1c5921f0c6d33804695b763b4eabd8d0c8d39da",
+        "blobSha": "73f0b745abee4d00a3064eb9033079e252555ed6",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Pages/Rollouts/59888/2026-09/pages.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -435,7 +435,7 @@
         "rollout": "144890",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Site Search/Rollouts/144890/2026-09/siteSearch.json",
-        "blobSha": "bbd55477c2a67f969289c3b7668c567b087e1e53",
+        "blobSha": "94fd9deeefa7ccb7499fa123f99f05a61e85f157",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Site%20Search/Rollouts/144890/2026-09/siteSearch.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -462,7 +462,7 @@
         "rollout": "140886",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Source Code/Rollouts/140886/2026-09/sourceCode.json",
-        "blobSha": "7cd046e6cde9815dfe4e4b60d61637abdba8aa88",
+        "blobSha": "3cc09484cfb20116bca93536145809ff9d9a2223",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Source%20Code/Rollouts/140886/2026-09/sourceCode.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -543,7 +543,7 @@
         "rollout": "176901",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Communication Preferences/Subscriptions/Rollouts/176901/2026-09/subscriptions.json",
-        "blobSha": "e93e7ef98e7593919612f36e353110e85c9b0ede",
+        "blobSha": "b95966782269c0f742e8381bde7aaac19dccaa87",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Communication%20Preferences/Subscriptions/Rollouts/176901/2026-09/subscriptions.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -626,7 +626,7 @@
         "rollout": "160898",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Conversations/Custom Channels/Rollouts/160898/2026-09/customChannels.json",
-        "blobSha": "f4f5040477324f03e86792a34fa08aacfb412005",
+        "blobSha": "4a66759f84254264cb9990abb528f9252957f2af",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Conversations/Custom%20Channels/Rollouts/160898/2026-09/customChannels.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -709,7 +709,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Appointments/Rollouts/321895/2026-09/appointments.json",
-        "blobSha": "b07f8646caa32c21cff9032cfbb41ee61ace3f0e",
+        "blobSha": "2f048837113fc65f424d8bcc81eae76765732528",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Appointments/Rollouts/321895/2026-09/appointments.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -738,7 +738,7 @@
           "130902"
         ],
         "specPath": "PublicApiSpecs/CRM/Associations/Rollouts/321895/2026-09/associations.json",
-        "blobSha": "e692d04d126ddce518301eea290c7ea4bbc3fae7",
+        "blobSha": "9e65ed9649ff99fc859e5fdbb89a47c027544d43",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Associations/Rollouts/321895/2026-09/associations.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -765,7 +765,7 @@
         "rollout": "130902",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Associations Schema/Rollouts/130902/2026-09/associationsSchema.json",
-        "blobSha": "09c5be9b55c40166fa6b2f7e199a4d42d37e2fd9",
+        "blobSha": "9e36d58fd38e58732960e62f9f65e2cd567690a5",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Associations%20Schema/Rollouts/130902/2026-09/associationsSchema.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -821,7 +821,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Calls/Rollouts/321895/2026-09/calls.json",
-        "blobSha": "4b870d1b5a40bcb65ca29f4e966d1a0b16c03695",
+        "blobSha": "ec3cdb3d4cf3321fd239ebe3a924ad5cf10a7835",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Calls/Rollouts/321895/2026-09/calls.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -850,7 +850,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Carts/Rollouts/321895/2026-09/carts.json",
-        "blobSha": "6d49825b05f04862df5284e99a8d6181da8df22e",
+        "blobSha": "5b4006d267a577a98639d4ec1c055ba5d207e236",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Carts/Rollouts/321895/2026-09/carts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -879,7 +879,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Commerce Payments/Rollouts/321895/2026-09/commercePayments.json",
-        "blobSha": "d69b5bdfd70e6849f27d7ca58b6bf64f550c7447",
+        "blobSha": "91390e45f12b7e0f0c8dcd187fb4ac2cb7b435bc",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Commerce%20Payments/Rollouts/321895/2026-09/commercePayments.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -908,7 +908,7 @@
           "206901"
         ],
         "specPath": "PublicApiSpecs/CRM/Commerce Subscriptions/Rollouts/321895/2026-09/commerceSubscriptions.json",
-        "blobSha": "da80340e0f639623903eec14a571b99cc4e16325",
+        "blobSha": "09a1b042e965f404447542d1d0989cc74ddca702",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Commerce%20Subscriptions/Rollouts/321895/2026-09/commerceSubscriptions.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -937,7 +937,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Communications/Rollouts/321895/2026-09/communications.json",
-        "blobSha": "542ecb094739f49738b31319e3bc5a7bbaebe54b",
+        "blobSha": "c0499e18372e2ca850c9c65ecc030203f20d528f",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Communications/Rollouts/321895/2026-09/communications.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -966,7 +966,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Companies/Rollouts/321895/2026-09/companies.json",
-        "blobSha": "e05410c0959461011db21aa4ae2e0ded8da95754",
+        "blobSha": "51fc3d07ea73897ccf5c56e6b829c5123bb380d8",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Companies/Rollouts/321895/2026-09/companies.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -995,7 +995,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Contacts/Rollouts/321895/2026-09/contacts.json",
-        "blobSha": "1cd6bf1b2bf7545469e04db362e34a103e978d4a",
+        "blobSha": "9d5857465d75479cfa97b04386d78a7ed238ee90",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Contacts/Rollouts/321895/2026-09/contacts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1024,7 +1024,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Courses/Rollouts/321895/2026-09/courses.json",
-        "blobSha": "64c2e99bcb48202e9b1584d48eed20e600d49b18",
+        "blobSha": "aefd484f5a2119bd2f94655c65f889e2e353dc77",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Courses/Rollouts/321895/2026-09/courses.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1051,7 +1051,7 @@
         "rollout": "146888",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Crm Owners/Rollouts/146888/2026-09/crmOwners.json",
-        "blobSha": "ddc8fb4cceab0e46deb27a531f6aba7bd49aba99",
+        "blobSha": "141056f276444c1b8e7ccd4e7e8124cc50be857e",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Crm%20Owners/Rollouts/146888/2026-09/crmOwners.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1107,7 +1107,7 @@
         "rollout": "157885",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Deal Splits/Rollouts/157885/2026-09/dealSplits.json",
-        "blobSha": "e6b36c5b14dadd0ad35be3869335922bd0c5dafb",
+        "blobSha": "6173f03466c97c74a7cf20135dcefb609c96ed3c",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Deal%20Splits/Rollouts/157885/2026-09/dealSplits.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1165,7 +1165,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Discounts/Rollouts/321895/2026-09/discounts.json",
-        "blobSha": "10fb271be77064e8469697f03be78823a2c4740f",
+        "blobSha": "fcfc5f1594b331fb1a44258a1d142760f269f0f6",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Discounts/Rollouts/321895/2026-09/discounts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1250,7 +1250,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Feedback Submissions/Rollouts/321895/2026-09/feedbackSubmissions.json",
-        "blobSha": "91cdf28e2e7c78718b387b9f4dde0a3dbae68cc3",
+        "blobSha": "7434a4ba6867e1758dc821bfe80a1180518bc760",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Feedback%20Submissions/Rollouts/321895/2026-09/feedbackSubmissions.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1279,7 +1279,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Fees/Rollouts/321895/2026-09/fees.json",
-        "blobSha": "d5ce3213f05a6033bf9b2ef470b27e22f736ce2a",
+        "blobSha": "1ea2d2239b27f0cb7df0cc672f877282d0d4ab7a",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Fees/Rollouts/321895/2026-09/fees.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1333,7 +1333,7 @@
         "rollout": "260892",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Forecasts/Rollouts/260892/2026-09/forecasts.json",
-        "blobSha": "fc7678f8cd238025d2407e33e47ffc442fd2780e",
+        "blobSha": "2b76891ee950f84ebb86afcba7f71e959f4939a5",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Forecasts/Rollouts/260892/2026-09/forecasts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1362,7 +1362,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Goal Targets/Rollouts/321895/2026-09/goalTargets.json",
-        "blobSha": "fa4245fc5bffaad02fdb9b1a6407b3a775143ea5",
+        "blobSha": "a1032d2e759534af26e42febb0a4531a61ca43cc",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Goal%20Targets/Rollouts/321895/2026-09/goalTargets.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1389,7 +1389,7 @@
         "rollout": "144903",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Imports/Rollouts/144903/2026-09/imports.json",
-        "blobSha": "3f2577dcd406d343cb49551400a42bc5f8668eb9",
+        "blobSha": "162744c45654e609892cc11c1d5a81c3775268e0",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Imports/Rollouts/144903/2026-09/imports.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1418,7 +1418,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Invoices/Rollouts/321895/2026-09/invoices.json",
-        "blobSha": "d3610cea63baf9536823140f4e36015c35d41cc1",
+        "blobSha": "233abe59406749faafdef0aba08ff531db3b97a7",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Invoices/Rollouts/321895/2026-09/invoices.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1447,7 +1447,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Leads/Rollouts/321895/2026-09/leads.json",
-        "blobSha": "ab11de9301939030e1fc0532a049ead8235ffcab",
+        "blobSha": "d3fc64b6f4a18a8a37c1c8cdb68361492a147b4c",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Leads/Rollouts/321895/2026-09/leads.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1474,7 +1474,7 @@
         "rollout": "199890",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Limits Tracking/Rollouts/199890/2026-09/limitsTracking.json",
-        "blobSha": "d353c4772626d91a5f2ae2cf9dece758cbe20575",
+        "blobSha": "dd2b41f3e5efc72ec4c0e8f94ab1a2732466fe28",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Limits%20Tracking/Rollouts/199890/2026-09/limitsTracking.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1532,7 +1532,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Listings/Rollouts/321895/2026-09/listings.json",
-        "blobSha": "3f111b8fb3da0f204d4578ecd896c07fcd717ceb",
+        "blobSha": "a400aef42f353ef0bd3d6f3afe62dcc6831d2f2b",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Listings/Rollouts/321895/2026-09/listings.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1590,7 +1590,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Meetings/Rollouts/321895/2026-09/meetings.json",
-        "blobSha": "77e70799d0002f64ab60aff39aaaa3f0eaa58b3f",
+        "blobSha": "337de0c57b5c3ce68e09837e19307843cb151bca",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Meetings/Rollouts/321895/2026-09/meetings.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1619,7 +1619,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Notes/Rollouts/321895/2026-09/notes.json",
-        "blobSha": "7a87454ece897e0fc0a5af9b04c89e26441c9a09",
+        "blobSha": "8d4911165999efb9d4f0e9b604a64dc61e49e009",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Notes/Rollouts/321895/2026-09/notes.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1646,7 +1646,7 @@
         "rollout": "196908",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Object Library/Rollouts/196908/2026-09/objectLibrary.json",
-        "blobSha": "510786e9c3f1da9c42733bf7fcafdefb23171c0c",
+        "blobSha": "19bfbbf7758ce2388d547c76e0263aaaa590e264",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Object%20Library/Rollouts/196908/2026-09/objectLibrary.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1731,7 +1731,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Partner Clients/Rollouts/321895/2026-09/partnerClients.json",
-        "blobSha": "da1749d87e3840df66f5aa57491e5e70dd9fc6c4",
+        "blobSha": "702ccfbd4e09ada5fbfe753b7291c0ea7d43431b",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Partner%20Clients/Rollouts/321895/2026-09/partnerClients.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1816,7 +1816,7 @@
           "145896"
         ],
         "specPath": "PublicApiSpecs/CRM/Pipelines/Rollouts/321972/2026-09/pipelines.json",
-        "blobSha": "71d94d9e7f549b433f126ed430f41bd63c7bea0a",
+        "blobSha": "4954c586dd5ca07ca5135edf4b3da12795b45b4d",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Pipelines/Rollouts/321972/2026-09/pipelines.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1845,7 +1845,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Postal Mail/Rollouts/321895/2026-09/postalMail.json",
-        "blobSha": "6ee29a31d530e1d83d9e5fefdb50d5f5833bc84f",
+        "blobSha": "77695c2ba86880b52ca729a356ecf41c73fdee42",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Postal%20Mail/Rollouts/321895/2026-09/postalMail.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1874,7 +1874,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Products/Rollouts/321895/2026-09/products.json",
-        "blobSha": "0e52d7049f797308211dff101caabbd1f7ff8a33",
+        "blobSha": "6c6a3f439b4e994ebc19f2442b7b905ff4c4a8fd",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Products/Rollouts/321895/2026-09/products.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1901,7 +1901,7 @@
         "rollout": "321895",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Projects/Rollouts/321895/2026-09/projects.json",
-        "blobSha": "0afa59aca1129195a3e95bce9f7e724a62b81973",
+        "blobSha": "543887005b96e53fc8b12586618362f94cd31003",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Projects/Rollouts/321895/2026-09/projects.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1955,7 +1955,7 @@
         "rollout": "215885",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Property Validations/Rollouts/215885/2026-09/propertyValidations.json",
-        "blobSha": "1f3d0d0d5cf247a78746a06156d8312337448370",
+        "blobSha": "b263355225ca8c8bd0dd6a06e6062ec25be0d4bc",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Property%20Validations/Rollouts/215885/2026-09/propertyValidations.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2038,7 +2038,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Quotes/Rollouts/321895/2026-09/quotes.json",
-        "blobSha": "e105b54bb68175e2553093cb8cf0c490e237bf60",
+        "blobSha": "88bb805585b6451975f4ad49d2130b78cec51afd",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Quotes/Rollouts/321895/2026-09/quotes.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2065,7 +2065,7 @@
         "rollout": "145900",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Schemas/Rollouts/145900/2026-09/schemas.json",
-        "blobSha": "97b017e26fbb1646106dbe1841cac6e7e4d8746a",
+        "blobSha": "88813104d2000d3bb4e35882d8410ad2a09d5ea4",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Schemas/Rollouts/145900/2026-09/schemas.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2123,7 +2123,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Tasks/Rollouts/321895/2026-09/tasks.json",
-        "blobSha": "cc4f78660b07e9ceb98af83000bdcc9161c309f6",
+        "blobSha": "72e2aff10982eb1af072f17c5145010d79323704",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Tasks/Rollouts/321895/2026-09/tasks.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2181,7 +2181,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Tickets/Rollouts/321895/2026-09/tickets.json",
-        "blobSha": "024814a79d7fe1f7d060c3ef02000e3818713d5c",
+        "blobSha": "d0ec0653a539915f750d78bd9e39c6753b025d77",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Tickets/Rollouts/321895/2026-09/tickets.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2264,7 +2264,7 @@
         "rollout": "148903",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Video Conferencing Extension/Rollouts/148903/2026-09/videoConferencingExtension.json",
-        "blobSha": "3640b7497b6aaee8fc27c08a9fe3cbbe60ffd5f7",
+        "blobSha": "adf787fd4344de9ddfae1376f510e5f5e76c6d5c",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Video%20Conferencing%20Extension/Rollouts/148903/2026-09/videoConferencingExtension.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2320,7 +2320,7 @@
           "138888"
         ],
         "specPath": "PublicApiSpecs/Events/Manage Event Definitions/Rollouts/333895/2026-09/manageEventDefinitions.json",
-        "blobSha": "a5e82b5860a777743e3dbc484231e83f86488cb7",
+        "blobSha": "ca5bbd2a1391ec7e75b3326d520a0f31f69d30f0",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Events/Manage%20Event%20Definitions/Rollouts/333895/2026-09/manageEventDefinitions.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2430,7 +2430,7 @@
         "rollout": "145892",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Marketing/Marketing Emails/Rollouts/145892/2026-09/marketingEmails.json",
-        "blobSha": "3474de3853c2286cc3f07dcf9371d83e57dba14a",
+        "blobSha": "1aa2c52984d9b197f755c69fce4d886922bbdcc8",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Marketing/Marketing%20Emails/Rollouts/145892/2026-09/marketingEmails.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2484,7 +2484,7 @@
         "rollout": "129888",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Marketing/Marketing Events/Rollouts/129888/2026-09/marketingEvents.json",
-        "blobSha": "79c75fb0e7a36d2194a48b1aace593b280cae451",
+        "blobSha": "ce27be18279e0d54d406241c29933e7b1c354c2b",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Marketing/Marketing%20Events/Rollouts/129888/2026-09/marketingEvents.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2565,7 +2565,7 @@
         "rollout": "145897",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Settings/Multicurrency/Rollouts/145897/2026-09/multicurrency.json",
-        "blobSha": "e6eed536507e4ee908018904734d92f81242e5ce",
+        "blobSha": "6ea35f91e819c251a1146239860da59957b46fec",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Settings/Multicurrency/Rollouts/145897/2026-09/multicurrency.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2592,7 +2592,7 @@
         "rollout": "207908",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Settings/Tax Rates/Rollouts/207908/2026-09/taxRates.json",
-        "blobSha": "643432ea9294fe285075a950027e748decd8104d",
+        "blobSha": "fd472b76016df3b406f860d24e97190a3706f446",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Settings/Tax%20Rates/Rollouts/207908/2026-09/taxRates.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2646,7 +2646,7 @@
         "rollout": "147891",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Webhooks/Webhooks/Rollouts/147891/2026-09/webhooks.json",
-        "blobSha": "c67a1be9474ecaaca6576f1ea9ef21db7b99ae89",
+        "blobSha": "d4d7b7f098d71e238df27d53e13a9fbf6328225d",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Webhooks/Webhooks/Rollouts/147891/2026-09/webhooks.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2673,7 +2673,7 @@
         "rollout": "284944",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Webhooks Journal/Webhooks Journal/Rollouts/284944/2026-09/webhooksJournal.json",
-        "blobSha": "bee2ff37074ec31d5012caf1688bfd0d2df718d1",
+        "blobSha": "4e59eb6686b5b8b30022470310b1c8297204f820",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Webhooks%20Journal/Webhooks%20Journal/Rollouts/284944/2026-09/webhooksJournal.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2700,9 +2700,10 @@
         "rollout": "321889",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Automation/Email Templates/Rollouts/321889/2026-09/emailTemplates.json",
-        "blobSha": "970bccc195680dc4e9731f866c6ca17c1ea74753",
+        "blobSha": "d556e27b5ad154b99bb32d524acf476a98f6b88c",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Automation/Email%20Templates/Rollouts/321889/2026-09/emailTemplates.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Automation - Email Templates API Definition",
@@ -2728,9 +2729,10 @@
         "rollout": "310885",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Commerce/Payment Links/Rollouts/310885/2026-09/paymentLinks.json",
-        "blobSha": "613fd5f52fc6515d8525f4215c2767bd8e6d2c86",
+        "blobSha": "b1daab12e86a46de6ba1cab76619fbf9908a5f40",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Commerce/Payment%20Links/Rollouts/310885/2026-09/paymentLinks.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Commerce - Payment Links API Definition",
@@ -2756,9 +2758,10 @@
         "rollout": "320893",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Commerce/Paymentsaccounts/Rollouts/320893/2026-09/paymentsaccounts.json",
-        "blobSha": "c111bfd07a1e5df9a2899dca588f2fb46564ab1c",
+        "blobSha": "aff192cc3a2ab847caed55d18a1e378ec1162ab6",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Commerce/Paymentsaccounts/Rollouts/320893/2026-09/paymentsaccounts.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Commerce - Paymentsaccounts API Definition",
@@ -2784,9 +2787,10 @@
         "rollout": "310989",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Commerce/Price Books/Rollouts/310989/2026-09/priceBooks.json",
-        "blobSha": "03146b49ef14023296f4cbbc42cef7614cf29024",
+        "blobSha": "8ea633a78c7f217e9f76090b308d1b65faabd320",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Commerce/Price%20Books/Rollouts/310989/2026-09/priceBooks.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Commerce - Price Books API Definition",
@@ -2868,9 +2872,10 @@
         "rollout": "320931",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Object Tags/Rollouts/320931/2026-09/objectTags.json",
-        "blobSha": "dc3476c06f11ebee1ff1cd5bea6003a7a1454485",
+        "blobSha": "40a539a9761233e32e4e44e9945e502b73973674",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Object%20Tags/Rollouts/320931/2026-09/objectTags.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "CRM - Object Tags API Definition",
@@ -2896,9 +2901,10 @@
         "rollout": "320924",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Pipeline Governance/Rollouts/320924/2026-09/pipelineGovernance.json",
-        "blobSha": "4f018c18016898580faa756e1ba3c799190cb041",
+        "blobSha": "c9d40690443e6ded70559c6c705e577bd38493db",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Pipeline%20Governance/Rollouts/320924/2026-09/pipelineGovernance.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "CRM - Pipeline Governance API Definition",
@@ -2924,9 +2930,10 @@
         "rollout": "310989",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Price Book Items Crm Reads Api/Rollouts/310989/2026-09/priceBookItemsCrmReadsApi.json",
-        "blobSha": "850e5e529ab1a99e72dacc3d38b47ac286447ffe",
+        "blobSha": "616e3ad95247613c5aa535a0358a384b0ccfec9d",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Price%20Book%20Items%20Crm%20Reads%20Api/Rollouts/310989/2026-09/priceBookItemsCrmReadsApi.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "CRM - Price Book Items Crm Reads Api API Definition",
@@ -2952,9 +2959,10 @@
         "rollout": "310989",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Price Books Crm Reads Api/Rollouts/310989/2026-09/priceBooksCrmReadsApi.json",
-        "blobSha": "e11cbf05ca518b19e564c674623bb3832d0e7e81",
+        "blobSha": "d795d755d40344a2d44ce8daba03bbc48350475d",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Price%20Books%20Crm%20Reads%20Api/Rollouts/310989/2026-09/priceBooksCrmReadsApi.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "CRM - Price Books Crm Reads Api API Definition",
@@ -2980,9 +2988,10 @@
         "rollout": "320937",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CRM/Tasks Series/Rollouts/320937/2026-09/tasksSeries.json",
-        "blobSha": "2224650821c3ce5fa03a981e135a86de07bb6ef6",
+        "blobSha": "7652b73e9805bd93cf6d168685d24e017c7046f0",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Tasks%20Series/Rollouts/320937/2026-09/tasksSeries.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "CRM - Tasks Series API Definition",
@@ -3008,9 +3017,10 @@
         "rollout": "325899",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Settings/Teams/Rollouts/325899/2026-09/teams.json",
-        "blobSha": "d6de726fc4a56ae7c63c21ee975d1050d2bc363d",
+        "blobSha": "8412e4b0a979556604dbfd7b3482411b2160869d",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Settings/Teams/Rollouts/325899/2026-09/teams.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Settings - Teams API Definition",
@@ -3143,5 +3153,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-18T18:23:54.810Z"
+  "updatedAt": "2026-12-18T18:45:20.049Z"
 }
