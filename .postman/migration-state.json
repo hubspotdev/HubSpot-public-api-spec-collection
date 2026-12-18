@@ -40,10 +40,10 @@
         "groupingCollectionUid": "26126890-ec44ac7a-e6de-47a5-9920-48c26e8ea36f",
         "apiFolderName": "Account Info API",
         "apiFolderId": "602a060a-4f61-4d89-8ec2-40c596ceb08d",
-        "versionFolderName": "2026-03 [latest]",
-        "versionFolderId": "f71cf548-a8ae-4945-a3f8-4bb2362cffff",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "c452a848-475c-4110-ba9c-c8a23446512a",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Account/Audit Logs": {
@@ -67,10 +67,10 @@
         "groupingCollectionUid": "26126890-ec44ac7a-e6de-47a5-9920-48c26e8ea36f",
         "apiFolderName": "Audit Logs API",
         "apiFolderId": "28ac597a-9057-441d-9f2f-6aaa6c7ff23b",
-        "versionFolderName": "2026-03 [latest]",
-        "versionFolderId": "1b544300-d34c-49ab-8020-0fcf855f92f8",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "e3ef402a-32c7-40a5-b731-0e164b9ec237",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Auth/Oauth": {
@@ -94,10 +94,10 @@
         "groupingCollectionUid": "26126890-1c1ed3ed-c1da-4b22-986d-7b31fd01b939",
         "apiFolderName": "v3 OAuth API",
         "apiFolderId": "26126890-be8f5494-409d-438f-8565-c1e8a6ce1e1f",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "85283cb2-1515-4ecc-9a71-6e00064c05ea",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Automation/Actions V4": {
@@ -177,10 +177,10 @@
         "groupingCollectionUid": "26126890-c13185bb-dede-45ae-a8d8-ae1a1d63385a",
         "apiFolderName": "Sequences API",
         "apiFolderId": "1f5567c1-1f01-4c9e-8214-79c5ae3f6791",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v4"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "94cdf019-4835-4521-bee2-327b9ce73149",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Business Units/Business Units": {
@@ -204,10 +204,10 @@
         "groupingCollectionUid": "26126890-177e1ace-347d-481b-9d2a-af2aada9cee8",
         "apiFolderName": "Business Unit API",
         "apiFolderId": "26126890-a9da2342-1fa4-48f0-940a-f103f1f4e705",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4b01fc97-2ac6-4eaa-b5f4-d0edaf73dee3",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Authors": {
@@ -231,10 +231,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Blog Authors API",
         "apiFolderId": "0f7480bd-a871-4ba5-a76a-78ee3f533275",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "c7a0c98f-5922-41bf-9737-dab8a5332040",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Blog Settings": {
@@ -258,10 +258,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Blog Settings API",
         "apiFolderId": "825eee6b-16e2-4a1a-9438-ae0a1bba820d",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "f539d9f8-ca1c-405d-8a15-f3896ea13574",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Cms Content Audit": {
@@ -285,10 +285,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Content Audit API",
         "apiFolderId": "984deb1f-09af-4495-9587-51b10256c128",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "18dc9261-339d-4242-8ba4-062e54bd7d44",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Domains": {
@@ -312,10 +312,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Domains API",
         "apiFolderId": "4ab75756-6b87-406b-9126-4b949a1b291b",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "a61ec8a5-7b63-4cac-9d65-58847838593e",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Hubdb": {
@@ -339,10 +339,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "HubDb API",
         "apiFolderId": "333af250-3f8e-435a-aec1-5cb9a54dcc8e",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "2026-03"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "cff8ef8f-d75b-48e9-bcea-363bb01d3930",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Media Bridge": {
@@ -366,10 +366,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Media Bridge API",
         "apiFolderId": "cc36ac77-b511-4cb6-9f35-960cb0fc8635",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v1"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "62eb3886-d18f-4982-9ed9-88f088e1bb0f",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Pages": {
@@ -393,10 +393,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Pages API",
         "apiFolderId": "3e32f56a-43b7-4440-9cf5-391312507052",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "c994ea6d-4d72-4215-855b-8bbe386962a2",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Posts": {
@@ -420,10 +420,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Blog Posts",
         "apiFolderId": "6f2f492f-88c1-45c1-b0ae-763981ade313",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "c8e69b85-db31-45bb-a86a-e61e11bef350",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Site Search": {
@@ -447,10 +447,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Site Search API",
         "apiFolderId": "8a00732f-1e43-47b9-b42f-8346f1f6f4ae",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "9a5e5f94-cdb3-44e7-9c05-d50d2afa20e4",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Source Code": {
@@ -474,10 +474,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "CMS Source Code API",
         "apiFolderId": "45de5a89-c7b5-463a-a544-84c0b4dd2890",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "fd26cd22-6553-4ff1-a97a-87ab5438dfa7",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Tags": {
@@ -501,10 +501,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "Blog Tags API",
         "apiFolderId": "444d8e30-3599-4355-81e7-3d5dade5a645",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "0dab09d1-f678-4609-b036-7fef7bb7b8a6",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CMS/Url Redirects": {
@@ -528,10 +528,10 @@
         "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
         "apiFolderName": "URL Redirects API",
         "apiFolderId": "122ceb26-b3be-4561-83cc-119bd4ee0840",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "83f8294e-8f86-4df2-a0c8-1054dad226f2",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Communication Preferences/Subscriptions": {
@@ -555,10 +555,10 @@
         "groupingCollectionUid": "26126890-393a8ae3-f0b7-4554-9343-4b2360e63e45",
         "apiFolderName": "Communcations API",
         "apiFolderId": "26126890-65099961-fd03-48e4-9b8d-dcd3674562a4",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v4"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "b5085e39-098b-4cc0-8a12-e16f5e44f360",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Conversations/Conversations": {
@@ -584,10 +584,10 @@
         "groupingCollectionUid": "26126890-cc463f6b-d702-4d75-b31b-938134ed0abe",
         "apiFolderName": "Conversations Inbox & Messages API",
         "apiFolderId": "f0da2f2e-150f-4970-aeb7-5ceb0cb49f5a",
-        "versionFolderName": "2026-09-beta [latest]",
-        "versionFolderId": "4497c221-bd29-4021-a4b7-75f80620ba24",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "56e236ba-1dc9-4a6e-ab58-c785de672bf7",
         "bindingLevel": "version",
-        "boundVersion": "2026-09-beta"
+        "boundVersion": "2026-09"
       }
     },
     "Conversations/Conversations Inbox & Messages": {
@@ -638,10 +638,10 @@
         "groupingCollectionUid": "26126890-cc463f6b-d702-4d75-b31b-938134ed0abe",
         "apiFolderName": "Custom Channels API",
         "apiFolderId": "aaa2258e-9bc8-433e-b96c-efdf4866f7af",
-        "versionFolderName": "v2026-03 [latest]",
-        "versionFolderId": "9c696ae3-d43c-4859-8b3c-8d4a728b8775",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "f6543247-c707-40ea-b48a-96c701aeeeec",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Conversations/Visitor Identification": {
@@ -721,10 +721,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Appointments API",
         "apiFolderId": "38c220e8-ba17-492c-a19d-3a31a557a2c1",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d26fde5f-fc99-4459-8b8b-b4e89aa0634a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Associations": {
@@ -862,10 +862,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Carts API",
         "apiFolderId": "f5ca4af6-a2c1-4796-9fb2-c43aec64d607",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "635f100f-da77-4fd2-9809-8d02c5f3f0e0",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Commerce Payments": {
@@ -891,10 +891,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Commerce Payments API",
         "apiFolderId": "81f0efe8-c898-4575-88fe-b0d8caadc6c9",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d1972446-b561-41d4-bc82-c34e7c4863de",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Commerce Subscriptions": {
@@ -920,10 +920,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Commerce Subscriptions API",
         "apiFolderId": "e128cc3a-f153-45a1-aea0-8662fb026e49",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "2026-03"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "1e381cd1-8d45-47f6-97cb-2d6279289cf7",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Communications": {
@@ -978,10 +978,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Companies API",
         "apiFolderId": "ba0b53aa-1c22-4196-a6fc-7e8c94a32f88",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "8a4c3a0e-c86d-402d-a606-936abee4a667",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Contacts": {
@@ -1007,10 +1007,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Contacts API",
         "apiFolderId": "9515c900-feeb-4b33-b2b9-25296670147c",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "2026-03"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4754ade2-4471-4401-8dbb-08abf921532a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Courses": {
@@ -1036,10 +1036,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Courses API",
         "apiFolderId": "8b9b0ef2-b269-41da-8f23-5c358f91c456",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "b66b834d-9443-49fd-98f4-912b0c9dfe08",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Crm Owners": {
@@ -1063,10 +1063,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Owners API",
         "apiFolderId": "3d0d9785-9e59-4d38-9a5f-4b10d4e1e637",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "77a5250d-59e5-4638-8851-c618d55fe5c3",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Custom Objects": {
@@ -1092,10 +1092,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Custom Objects API",
         "apiFolderId": "964e1802-aebe-4f2a-8a78-15da83b624be",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "5d7e5595-d27c-435a-92bc-98cca3a553b0",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Deal Splits": {
@@ -1119,10 +1119,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Deal Splits API",
         "apiFolderId": "a0c44b09-d45c-448f-9499-399a01a13833",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "ce8c4f0b-f957-4a13-8c2d-6d79b0e538ca",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Deals": {
@@ -1148,10 +1148,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Deals API",
         "apiFolderId": "b40cefb3-622e-4b59-944c-a12d5f41e2b6",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "48a07981-c797-49f5-bc11-e83e65816fda",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Discounts": {
@@ -1177,10 +1177,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Discounts API",
         "apiFolderId": "7c351482-6621-46f7-8779-e0015ed1197e",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "593f1618-73d0-4d0a-ab12-55fb0c31c72a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Emails": {
@@ -1233,10 +1233,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Exports API",
         "apiFolderId": "48ad4283-3935-4b11-bbcc-01f597a6e249",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "074527be-b306-4efa-b6fc-f36f40b28ab2",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Feedback Submissions": {
@@ -1262,10 +1262,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Feedback Submissions API",
         "apiFolderId": "334eb174-7fce-4ff0-b3fb-31f12a0b6e88",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "9c4c5b48-33c8-4655-ac89-3df90999bb32",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Fees": {
@@ -1291,10 +1291,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Fees API",
         "apiFolderId": "4569a9ba-b5a3-4310-991c-d86e55cd1f96",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d83f5262-08cd-45ef-a72b-a61411c930ad",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Forecast Types": {
@@ -1345,10 +1345,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Forecasts Read API",
         "apiFolderId": "0c4c55ff-342e-4e1d-b516-416e04980cbc",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "090f8866-8392-4385-80b1-d88cebd48f08",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Goal Targets": {
@@ -1401,10 +1401,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Imports API",
         "apiFolderId": "a97e9b01-e1b8-4725-bc5a-13be5d6c8098",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "2544ba5e-f8b9-49e6-8ac5-b515326a4ed2",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Invoices": {
@@ -1430,10 +1430,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Invoices API",
         "apiFolderId": "2f0cd1a7-ea0d-417b-86c8-eaa15e2cad00",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "da8146df-87d4-4d2d-9373-a93d351cd562",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Leads": {
@@ -1459,10 +1459,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Leads API",
         "apiFolderId": "e57881b6-7112-426c-9930-c9c3c2aa6fea",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "6992de62-78dc-41b7-92bd-cd5cb2374a8c",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Limits Tracking": {
@@ -1486,10 +1486,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Limits Tracking API",
         "apiFolderId": "3b033026-06b0-4f48-ae7b-8e282119b393",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "8d82b695-4b5e-4075-9a80-2223a9e4bd66",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Line Items": {
@@ -1515,10 +1515,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Line Items API",
         "apiFolderId": "e342797c-7cd4-4c76-8b7f-f6d347f087be",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "7f119a29-3c40-4bcc-8100-3e526c89a401",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Listings": {
@@ -1544,10 +1544,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Listings API",
         "apiFolderId": "addb6841-ad5f-4216-888e-e9923fe1fea6",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "216f87e0-6410-4c8a-a70d-bcede571925e",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Lists": {
@@ -1573,10 +1573,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Lists API",
         "apiFolderId": "d80bfd05-6a5f-4b1d-8949-175ccde39c21",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "f96fdf3d-3556-4f6c-b59e-b4057ca8b214",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Meetings": {
@@ -1685,10 +1685,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Objects API",
         "apiFolderId": "a431e95c-224f-41dd-94ca-ab1c694bbb31",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "2025-09"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4531c5a4-e817-48a4-8b95-801f3ff0a307",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Orders": {
@@ -1714,10 +1714,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Orders API",
         "apiFolderId": "d38e7984-be37-419f-b794-46a1ba2bfb8b",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "9dc15598-ea12-4a17-8a81-ddd8901a7d40",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Partner Clients": {
@@ -1743,10 +1743,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Partner Clients API",
         "apiFolderId": "49c23a9a-b7d6-4e9a-8e03-d8fafb299f62",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4c9d599e-e7b8-4628-8935-42756d29ca83",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Partner Services": {
@@ -1772,10 +1772,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Partner Services API",
         "apiFolderId": "d1fa95f7-6536-4971-b750-f53678856e73",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "484ba6ea-803a-4d1c-b231-b5864af6de52",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Payments": {
@@ -1828,10 +1828,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Pipelines API",
         "apiFolderId": "e3f98f93-b5c2-411a-a1c8-b8afb7bbdd93",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "b7d427ef-0355-4655-8041-4c9c3d2abd5b",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Postal Mail": {
@@ -1886,10 +1886,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Products API",
         "apiFolderId": "f29eb58e-a25f-4c80-8c01-6edc5b569033",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "badf348b-5058-4b08-805b-fde8a49c9462",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Projects": {
@@ -1913,10 +1913,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Projects API",
         "apiFolderId": "7198ee43-9e14-485c-80ae-4ba6d323fe3c",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d60a9708-1874-4066-9fe3-adc3072c8122",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Properties": {
@@ -1940,10 +1940,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Properties API",
         "apiFolderId": "5db99871-09e2-4172-8f37-34e142c99d42",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "2025-09"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "bec4e957-f5de-419c-9c90-93ed4b35bde6",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Property Validations": {
@@ -1967,10 +1967,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Property Validations API",
         "apiFolderId": "a517a5d1-5081-41bd-ac90-b6ad6793c8b2",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "46ba7a3d-b928-4b2a-a06f-d9a8f24369f2",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Public App Crm Cards": {
@@ -1994,10 +1994,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "CRM Cards API",
         "apiFolderId": "d2af61b2-b7d8-4a36-bead-cb5ec202e76f",
-        "versionFolderName": "V3",
-        "versionFolderId": "3851d061-d6f8-46df-9f36-13239c0d988b",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "1a121782-32ca-4772-ab1a-aca116016b31",
         "bindingLevel": "version",
-        "boundVersion": "v3"
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Public App Feature Flags V3": {
@@ -2021,10 +2021,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Feature Flags API",
         "apiFolderId": "2afd23b8-ce1d-4f91-8421-c539e1e568e6",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4002ee4b-4d66-4b36-80d8-dabb91636623",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Quotes": {
@@ -2050,10 +2050,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Quotes API",
         "apiFolderId": "1a40dfa6-5213-47af-81aa-d1f3628e40d3",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "fc166d39-a535-411f-bdb5-81b6a6223876",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Schemas": {
@@ -2077,10 +2077,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Schemas API",
         "apiFolderId": "c137e687-04e7-4d87-a47b-49233fa8bb04",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "442c8421-6045-4256-8cca-8e0ae07ef50e",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Services": {
@@ -2106,10 +2106,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Services API",
         "apiFolderId": "314dd66e-522a-4334-9093-118516f14d20",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d70ee1ae-446d-4512-a8f2-8ac7115bb1db",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Tasks": {
@@ -2164,10 +2164,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Taxes API",
         "apiFolderId": "7289bc0c-cff2-446c-97b9-f9e8212b1c06",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d1ab2989-2156-4a1d-bf71-f57af7cb85bd",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Tickets": {
@@ -2193,10 +2193,10 @@
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Tickets API",
         "apiFolderId": "9e523161-1e1a-4564-b1b1-ceda52e7f7da",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "dcbf6b8a-84a1-45a7-a341-9ce6a06ea132",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Timeline": {
@@ -2303,10 +2303,10 @@
         "groupingCollectionUid": "26126890-7e433548-43f3-4a64-83b5-989f6e81694f",
         "apiFolderName": "Events API",
         "apiFolderId": "1bf19531-b7be-428c-a84b-1cdc8ab62350",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "fe1e9422-fd61-491c-8868-be39106fb820",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Events/Manage Event Definitions": {
@@ -2388,10 +2388,10 @@
         "groupingCollectionUid": "26126890-feae66ed-9a0d-4354-8f57-51b856b57ff4",
         "apiFolderName": "Campaigns API",
         "apiFolderId": "aef6c5a7-8646-4863-b3d0-5404b687f204",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "7492108f-1940-43e7-873a-960d7b8f5258",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Marketing/Forms": {
@@ -2442,10 +2442,10 @@
         "groupingCollectionUid": "26126890-feae66ed-9a0d-4354-8f57-51b856b57ff4",
         "apiFolderName": "Marketing Emails API",
         "apiFolderId": "65bddadd-18ad-46e0-9af1-6e01ddd066e7",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "233421bb-e1b4-45b7-845a-c042a472d3e8",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Marketing/Marketing Emails V3": {
@@ -2496,10 +2496,10 @@
         "groupingCollectionUid": "26126890-feae66ed-9a0d-4354-8f57-51b856b57ff4",
         "apiFolderName": "Marketing Events API",
         "apiFolderId": "3a35d464-c4e8-4d84-b601-403834de1d89",
-        "versionFolderName": "2026-03 [latest]",
-        "versionFolderId": "4727d1ea-be86-4870-be29-81ea10299476",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "587ad5dd-9e67-4a82-a7ee-afb0b4a105af",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Marketing/Single-send": {
@@ -2523,10 +2523,10 @@
         "groupingCollectionUid": "26126890-feae66ed-9a0d-4354-8f57-51b856b57ff4",
         "apiFolderName": "Single-Send API",
         "apiFolderId": "6553d167-3550-48d8-b8c6-fbc31dd94771",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v4"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "329c5e30-a3e5-4584-8f64-afc14debaa8a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Marketing/Transactional Single Send": {
@@ -2604,10 +2604,10 @@
         "groupingCollectionUid": "26126890-177e1ace-347d-481b-9d2a-af2aada9cee8",
         "apiFolderName": "Tax Rates API",
         "apiFolderId": "ef9c02dd-9ff5-470c-846c-c344b245780c",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v1"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "b78c2bdb-97e0-41a3-bb08-cc3907baf90a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Settings/User Provisioning": {
@@ -2631,10 +2631,10 @@
         "groupingCollectionUid": "26126890-177e1ace-347d-481b-9d2a-af2aada9cee8",
         "apiFolderName": "User Provisioning API",
         "apiFolderId": "658f263e-2278-478c-ba95-673596adf710",
-        "versionFolderName": null,
-        "versionFolderId": null,
-        "bindingLevel": "api",
-        "boundVersion": "v3"
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "6ae5dbb9-ccf4-4e1f-87ff-89cec2d42462",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Webhooks/Webhooks": {
@@ -2658,10 +2658,10 @@
         "groupingCollectionUid": "26126890-83294135-c996-4e81-8491-4cef2c52eab8",
         "apiFolderName": "Webhooks API",
         "apiFolderId": "b70d192e-0504-4507-8b3e-041abeb93a5b",
-        "versionFolderName": "2026-03 [latest]",
-        "versionFolderId": "0f6c4ed5-6419-4f79-827e-11bddd86bdf3",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "20d9386f-3dcd-4832-b983-ba696434bbb2",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Webhooks Journal/Webhooks Journal": {
@@ -2685,10 +2685,10 @@
         "groupingCollectionUid": "26126890-83294135-c996-4e81-8491-4cef2c52eab8",
         "apiFolderName": "Webhooks Journal API",
         "apiFolderId": "26126890-6698166f-e252-432e-a560-f0bfdbc78ee0",
-        "versionFolderName": "2026-03 [latest]",
-        "versionFolderId": "26126890-065f8aaf-66cf-4441-919b-6fb83311dd01",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "a34eb455-f1fd-4eb7-ad74-54310c90a46e",
         "bindingLevel": "version",
-        "boundVersion": "2026-03"
+        "boundVersion": "2026-09"
       }
     },
     "Automation/Email Templates": {
@@ -3143,5 +3143,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-11-23T07:04:37.690Z"
+  "updatedAt": "2026-12-18T18:23:54.810Z"
 }
