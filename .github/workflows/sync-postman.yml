@@ -1,0 +1,45 @@
+name: sync postman
+
+on:
+  workflow_run:
+    workflows: [sync upstream]
+    types: [completed]
+  workflow_dispatch:
+
+jobs:
+  sync:
+    # For workflow_run triggers, only run when the upstream sync succeeded.
+    # workflow_dispatch always runs regardless.
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: run postman sync
+        env:
+          POSTMAN_API_KEY: ${{ secrets.POSTMAN_API_KEY }}
+        run: node .postman/sync.mjs --apply --repo .
+
+      - name: commit updated state
+        run: |
+          git add .postman/migration-state.json
+          if git diff --cached --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "Update migration state after sync apply [skip ci]"
+            git push origin main
+          fi
