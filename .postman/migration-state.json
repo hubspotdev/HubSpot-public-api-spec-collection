@@ -120,11 +120,11 @@
         "groupingCollection": "Automation API Collections",
         "groupingCollectionUid": "26126890-c13185bb-dede-45ae-a8d8-ae1a1d63385a",
         "apiFolderName": "Actions V4 API",
-        "apiFolderId": null,
-        "versionFolderName": "v4",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "dec288de-1358-4673-b457-c855161d70ab",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "3d2a3b55-e417-487b-836f-58511bf0b56c",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Automation/Automation V4": {
@@ -147,11 +147,11 @@
         "groupingCollection": "Automation API Collections",
         "groupingCollectionUid": "26126890-c13185bb-dede-45ae-a8d8-ae1a1d63385a",
         "apiFolderName": "Automation V4 API",
-        "apiFolderId": null,
-        "versionFolderName": "v4",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "c42aa00a-52f0-4e2a-9c73-64cf963d17df",
+        "versionFolderName": "v4 [latest]",
+        "versionFolderId": "98c45c80-e326-4936-8888-10a251c8a74c",
+        "bindingLevel": "version",
+        "boundVersion": "v4"
       }
     },
     "Automation/Sequences": {
@@ -664,11 +664,11 @@
         "groupingCollection": "Conversations API Collections",
         "groupingCollectionUid": "26126890-cc463f6b-d702-4d75-b31b-938134ed0abe",
         "apiFolderName": "Visitor Identification API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "adaafcce-37cc-4803-9733-cab6ea6f9aaf",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "12b6b9ed-f682-4d6d-8378-a3cf9cccc9ff",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/App Uninstalls": {
@@ -691,11 +691,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "App Uninstalls API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "fc72d99c-00d5-467f-a753-251c846b2e13",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "2dc736f1-0345-4e0e-a22e-3f96e89106cf",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Appointments": {
@@ -749,11 +749,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Associations API",
-        "apiFolderId": null,
-        "versionFolderName": "2025-09",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "415512bd-daa4-4278-b598-26517a1f36eb",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "21c110e5-e649-472b-aae9-a62a509496b5",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Associations Schema": {
@@ -776,11 +776,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Associations Schema API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "915ac85a-23b9-4f5e-aab5-2f03e6d1c3f6",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "07b954db-552b-477e-9327-1cf86e79c914",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Calling Extensions": {
@@ -803,11 +803,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Calling Extensions API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "8ece9885-a8b3-4c25-a690-3d8afee6601d",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "da81cf4e-2a20-41d0-b118-b7605319756f",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Calls": {
@@ -832,11 +832,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Calls API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "a12140d2-6990-4bef-8f9b-e104028cddb9",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4a97de33-51b2-468d-80bb-9db287eeeb0d",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Carts": {
@@ -948,11 +948,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Communications API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "ea66feb7-a88e-4985-a992-eb0bd3d847b1",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "3c05c101-ff91-4431-a1e6-583d80d0c99b",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Companies": {
@@ -1205,11 +1205,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Emails API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "0d6289d2-bcea-424f-9e99-a8295d6d04f0",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "2b96a7fc-f746-4973-abf3-d6d5278c13a5",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Exports": {
@@ -1317,11 +1317,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Forecast Types API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "c915d505-8cc4-45a3-8ea2-54120871f863",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "5b3ae3ff-57dc-4128-8b33-52cc49b211f5",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Forecasts": {
@@ -1373,11 +1373,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Goal Targets API",
-        "apiFolderId": null,
-        "versionFolderName": "2026-03",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "acc1e93b-4b00-4a75-b21d-8d320908eac3",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "1c1c8add-e4ac-402d-b98d-8f4ac6b1b4fa",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Imports": {
@@ -1601,11 +1601,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Meetings API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "c83231e3-7a7b-4132-b62a-bdcc1c8adf9a",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "f0273f48-340f-4aa7-bf64-1868e027d39d",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Notes": {
@@ -1630,11 +1630,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Notes API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "073b6d36-5651-4486-8ee4-ccc60620c513",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "7c6b5ee5-505d-48e2-ae81-509fcb890570",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Object Library": {
@@ -1657,11 +1657,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Object Library API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "d08f16c1-2a95-48e1-930b-ac1ca3f6c9a0",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "7c1460f1-07ef-47e5-a435-023819ddd320",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Objects": {
@@ -1856,11 +1856,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Postal Mail API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "05abd3ef-82a5-4a88-9d19-e7857cd0aed4",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "9a2b4af2-7661-4974-bf68-401d53380001",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Products": {
@@ -2134,11 +2134,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Tasks API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "9307a050-bb0a-4ed2-8986-149ad518d227",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "9a6ff7f8-680a-44bb-baea-c9cbf74c025d",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Taxes": {
@@ -2219,11 +2219,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Timeline API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "4f0d151d-2784-4ceb-8884-8601e9655d51",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "45f439f6-4c32-4cb5-90b5-ff51e6cfa2d6",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Users": {
@@ -2248,11 +2248,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Users API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "f59a5a2c-23d1-41de-98e0-0f12435dfaf7",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "e10ea8fd-32d4-40ca-8666-2303f24d645d",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "CRM/Video Conferencing Extension": {
@@ -2275,11 +2275,11 @@
         "groupingCollection": "CRM API Collections",
         "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
         "apiFolderName": "Video Conferencing Extension API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "196c4c0f-e129-4b07-bf91-9c7322912f86",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "6b605380-092b-4a4f-b547-c1bcd8fe47ee",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Events/Events": {
@@ -2331,11 +2331,11 @@
         "groupingCollection": "Events API Collections",
         "groupingCollectionUid": "26126890-7e433548-43f3-4a64-83b5-989f6e81694f",
         "apiFolderName": "Manage Event Definitions API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "52e9d114-8604-4060-88dc-01b663d89770",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "a9a5fa62-430c-46c3-8b2a-41c2a4462591",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Events/Send Event Completions": {
@@ -2358,11 +2358,11 @@
         "groupingCollection": "Events API Collections",
         "groupingCollectionUid": "26126890-7e433548-43f3-4a64-83b5-989f6e81694f",
         "apiFolderName": "Send Event Completions API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "0999e601-c061-42e6-9f46-dff0e1828bcb",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "4118f5a7-d8d3-45b2-880a-58c868361bf9",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Marketing/Campaigns Public Api": {
@@ -2549,11 +2549,11 @@
         "groupingCollection": "Marketing API Collections",
         "groupingCollectionUid": "26126890-feae66ed-9a0d-4354-8f57-51b856b57ff4",
         "apiFolderName": "Transactional Single Send API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "5a975da2-28c6-472b-97c8-0307cb807128",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "61e80e19-b6a1-4e88-b53e-23cb8218945d",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Settings/Multicurrency": {
@@ -2576,11 +2576,11 @@
         "groupingCollection": "Settings API Collections",
         "groupingCollectionUid": "26126890-177e1ace-347d-481b-9d2a-af2aada9cee8",
         "apiFolderName": "Multicurrency API",
-        "apiFolderId": null,
-        "versionFolderName": "v3",
-        "versionFolderId": null,
-        "bindingLevel": null,
-        "boundVersion": null
+        "apiFolderId": "b8311af9-da61-467d-afd9-63a0af7ebd5c",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "f0712b95-633b-43ad-b07a-034d61adeb1a",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
       }
     },
     "Settings/Tax Rates": {
@@ -3153,5 +3153,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-18T18:45:20.049Z"
+  "updatedAt": "2026-12-18T19:17:30.847Z"
 }
