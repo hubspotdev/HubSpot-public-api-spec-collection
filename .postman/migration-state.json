@@ -14,8 +14,8 @@
     "upload": "reports/04-upload-specs-apply-2026-07-01T19-47-59-989Z.json",
     "map": "reports/05-map-plan-2026-07-01T19-48-36-032Z.json"
   },
-  "apiCount": 108,
-  "skippedCount": 11,
+  "apiCount": 116,
+  "skippedCount": 3,
   "apis": {
     "Account/Account Info": {
       "group": "Account",
@@ -3036,6 +3036,238 @@
       },
       "createdBy": "phase2-sync",
       "createdAt": "2026-11-20T16:05:12.398Z"
+    },
+    "CMS/Url Mappings": {
+      "group": "CMS",
+      "api": "Url Mappings",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "149915",
+        "otherRollouts": [],
+        "specPath": "PublicApiSpecs/CMS/Url Mappings/Rollouts/149915/2026-09/urlMappings.json",
+        "blobSha": "a547b75c3d0316e8de437bf95f5511d6752bb903",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Url%20Mappings/Rollouts/149915/2026-09/urlMappings.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "CMS - Url Mappings API Definition",
+        "specId": "2a922a4b-8872-488d-9433-9eab98ff7dab",
+        "groupingCollection": "CMS API Collections",
+        "groupingCollectionUid": "26126890-d92a58c8-a135-4e2e-9105-f5d616502470",
+        "apiFolderName": "Url Mappings API",
+        "apiFolderId": "cb5dbbbe-7a0b-4295-a7b9-951de70f4d4d",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "026fbf8a-4613-40b9-bb9c-279eef00d240",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:27:57.042Z"
+    },
+    "CRM/Contracts": {
+      "group": "CRM",
+      "api": "Contracts",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "321895",
+        "otherRollouts": [
+          "424"
+        ],
+        "specPath": "PublicApiSpecs/CRM/Contracts/Rollouts/321895/2026-09/contracts.json",
+        "blobSha": "48b0a9b4f8dee5152e178d4e8c3c8f76f29e3936",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Contracts/Rollouts/321895/2026-09/contracts.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "CRM - Contracts API Definition",
+        "specId": "07e62f7d-c846-4e03-a685-6e3305b7a5ef",
+        "groupingCollection": "CRM API Collections",
+        "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
+        "apiFolderName": "Contracts API",
+        "apiFolderId": "8b9d4a68-dd89-43b0-8781-0f03745354a7",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "d1b61153-a6e8-4b7a-b35d-db6e5df5b6f7",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:28:14.866Z"
+    },
+    "CRM/Subscription Lifecycle": {
+      "group": "CRM",
+      "api": "Subscription Lifecycle",
+      "latestVersion": "v1",
+      "selectionReason": "semantic",
+      "repo": {
+        "rollout": "206901",
+        "otherRollouts": [],
+        "specPath": "PublicApiSpecs/CRM/Subscription Lifecycle/Rollouts/206901/v1/subscriptionLifecycle.json",
+        "blobSha": "6cad9a3c68009906db925d68c4390c2b4737e578",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Subscription%20Lifecycle/Rollouts/206901/v1/subscriptionLifecycle.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "CRM - Subscription Lifecycle API Definition",
+        "specId": "f4947eef-a7c1-4b34-bbbe-0f6805772807",
+        "groupingCollection": "CRM API Collections",
+        "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
+        "apiFolderName": "Subscription Lifecycle API",
+        "apiFolderId": "b990ff00-f895-4eeb-98f4-c1aae882b491",
+        "versionFolderName": "v1 [latest]",
+        "versionFolderId": "f7fd9ddc-acb3-40a6-9bc1-902e7b2da4f4",
+        "bindingLevel": "version",
+        "boundVersion": "v1"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:29:09.470Z"
+    },
+    "CRM/Transcriptions": {
+      "group": "CRM",
+      "api": "Transcriptions",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "178922",
+        "otherRollouts": [],
+        "specPath": "PublicApiSpecs/CRM/Transcriptions/Rollouts/178922/2026-09/transcriptions.json",
+        "blobSha": "7a27c25ae4bdd78faa569750b749192b881e71ae",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Transcriptions/Rollouts/178922/2026-09/transcriptions.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "CRM - Transcriptions API Definition",
+        "specId": "439a3a66-8f36-473a-99ba-f0ea88a3f3c6",
+        "groupingCollection": "CRM API Collections",
+        "groupingCollectionUid": "26126890-fa75a62c-7a82-4c9e-ad99-edb189d8a73e",
+        "apiFolderName": "Transcriptions API",
+        "apiFolderId": "85fb7b2d-b8ec-43b2-a6a6-72d69a060223",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "2a09a00a-9466-40f0-ba06-8914b0bdbcae",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:29:39.933Z"
+    },
+    "Data Studio/Datasource Ingestion": {
+      "group": "Data Studio",
+      "api": "Datasource Ingestion",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "319009",
+        "otherRollouts": [
+          "248886"
+        ],
+        "specPath": "PublicApiSpecs/Data Studio/Datasource Ingestion/Rollouts/319009/2026-09/datasourceIngestion.json",
+        "blobSha": "007d6dd4e5757e2ec97ca553384ceda8fd55ad27",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Data%20Studio/Datasource%20Ingestion/Rollouts/319009/2026-09/datasourceIngestion.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "Data Studio - Datasource Ingestion API Definition",
+        "specId": "775200ef-2773-4a5f-b44c-6b3e8d47bbbf",
+        "groupingCollection": "Data Studio API Collections",
+        "groupingCollectionUid": "26126890-53e5534e-2a13-4134-90bd-913a5b7bd690",
+        "apiFolderName": "Datasource Ingestion API",
+        "apiFolderId": "3a56c82b-9d2f-4034-b3c7-3893ece4a643",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "e5495c64-5248-46f3-9393-ac397a2dafd7",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:34:59.002Z"
+    },
+    "Files/Files": {
+      "group": "Files",
+      "api": "Files",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "319002",
+        "otherRollouts": [
+          "140950"
+        ],
+        "specPath": "PublicApiSpecs/Files/Files/Rollouts/319002/2026-09/files.json",
+        "blobSha": "b90a9235ac2dff94d20b84bd6ec24cfef4d43a6b",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Files/Files/Rollouts/319002/2026-09/files.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "Files - Files API Definition",
+        "specId": "cde54ccb-302e-45c3-90ba-9731937b6cce",
+        "groupingCollection": "Files API Collections",
+        "groupingCollectionUid": "26126890-d82cf828-aeb5-4145-8098-fdf4de30f65b",
+        "apiFolderName": "Files API",
+        "apiFolderId": "765c4604-2e6b-490e-8fec-bce7ecdf0781",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "af43604e-24dc-414c-843f-67ddc75c12bb",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:35:14.864Z"
+    },
+    "Meta/Origins": {
+      "group": "Meta",
+      "api": "Origins",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "302900",
+        "otherRollouts": [
+          "277913"
+        ],
+        "specPath": "PublicApiSpecs/Meta/Origins/Rollouts/302900/2026-09/origins.json",
+        "blobSha": "e2cc84bf3700e20bff8cdf9e6df0974dfa502989",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Meta/Origins/Rollouts/302900/2026-09/origins.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "Meta - Origins API Definition",
+        "specId": "1e03f605-c4e0-41ce-a37b-d62c214844a4",
+        "groupingCollection": "Meta API Collections",
+        "groupingCollectionUid": "26126890-812ba63f-d2ea-43b6-9cb5-1d79da0e03ee",
+        "apiFolderName": "Origins API",
+        "apiFolderId": "41b5ef24-dc09-4798-a5b8-cc7dbf4836b1",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "bf2b2509-7511-4910-ae8c-b210cf715c97",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:40:08.958Z"
+    },
+    "Scheduler/Meetings": {
+      "group": "Scheduler",
+      "api": "Meetings",
+      "latestVersion": "2026-09",
+      "selectionReason": "released-date",
+      "repo": {
+        "rollout": "177892",
+        "otherRollouts": [],
+        "specPath": "PublicApiSpecs/Scheduler/Meetings/Rollouts/177892/2026-09/meetings.json",
+        "blobSha": "e8a93eccc6e4b51e97cbe27899d2d02933ca20f2",
+        "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Scheduler/Meetings/Rollouts/177892/2026-09/meetings.json",
+        "curatedCollectionPath": null
+      },
+      "postman": {
+        "specName": "Scheduler - Meetings API Definition",
+        "specId": "d9cd69f9-47c5-40c9-8204-dc27608e7ee6",
+        "groupingCollection": "Scheduler API Collections",
+        "groupingCollectionUid": "26126890-4724c413-521d-471b-979a-4df3ac2a4711",
+        "apiFolderName": "Meetings API",
+        "apiFolderId": "30d97200-7eeb-4151-8a2d-9c2e81472f83",
+        "versionFolderName": "2026-09 [latest]",
+        "versionFolderId": "b7bd0127-f5a4-47f6-8ec5-7940ba3f2e88",
+        "bindingLevel": "version",
+        "boundVersion": "2026-09"
+      },
+      "createdBy": "phase2-sync",
+      "createdAt": "2026-12-18T19:40:23.145Z"
     }
   },
   "skipped": [
@@ -3056,102 +3288,15 @@
       ]
     },
     {
-      "group": "CRM",
-      "api": "Contracts",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "v3"
-      ]
-    },
-    {
-      "group": "CRM",
-      "api": "Subscription Lifecycle",
-      "reason": "no-collection",
-      "versions": [
-        "2026-09-beta",
-        "v1"
-      ]
-    },
-    {
-      "group": "CRM",
-      "api": "Transcriptions",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "v3"
-      ]
-    },
-    {
-      "group": "CMS",
-      "api": "Url Mappings",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "v3"
-      ]
-    },
-    {
-      "group": "Data Studio",
-      "api": "Datasource Ingestion",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "2026-09-beta"
-      ]
-    },
-    {
-      "group": "Files",
-      "api": "Files",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "v3"
-      ]
-    },
-    {
       "group": "Marketing",
       "api": "Aeo",
       "reason": "no-collection",
       "versions": [
         "2026-09-beta"
       ]
-    },
-    {
-      "group": "Meta",
-      "api": "Origins",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "2026-09-beta",
-        "v1"
-      ]
-    },
-    {
-      "group": "Scheduler",
-      "api": "Meetings",
-      "reason": "no-collection",
-      "versions": [
-        "2025-09",
-        "2026-03",
-        "2026-09",
-        "v3"
-      ]
     }
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-18T19:17:30.847Z"
+  "updatedAt": "2026-12-18T19:40:36.521Z"
 }

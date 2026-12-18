@@ -1,5 +1,5 @@
 {
   "ignoreGroups": ["Test"],
-  "ignoreApis": [],
+  "ignoreApis": ["Account/Test Child Api", "CRM/Bucket_Test111"],
   "rollApiLevelFolders": true
 }
