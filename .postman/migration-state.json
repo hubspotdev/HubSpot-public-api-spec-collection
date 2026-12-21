@@ -850,7 +850,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Carts/Rollouts/321895/2026-09/carts.json",
-        "blobSha": "5b4006d267a577a98639d4ec1c055ba5d207e236",
+        "blobSha": "1aaf992ec23c806ecfa6902102997881ad6c36e5",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Carts/Rollouts/321895/2026-09/carts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -1816,7 +1816,7 @@
           "145896"
         ],
         "specPath": "PublicApiSpecs/CRM/Pipelines/Rollouts/321972/2026-09/pipelines.json",
-        "blobSha": "4954c586dd5ca07ca5135edf4b3da12795b45b4d",
+        "blobSha": "3df4ce6627574c6009401c18f3345f9f8b76047e",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Pipelines/Rollouts/321972/2026-09/pipelines.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -3192,9 +3192,10 @@
           "140950"
         ],
         "specPath": "PublicApiSpecs/Files/Files/Rollouts/319002/2026-09/files.json",
-        "blobSha": "b90a9235ac2dff94d20b84bd6ec24cfef4d43a6b",
+        "blobSha": "d13e3fcec95315a91352d2ca6b4aa989d14cb056",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Files/Files/Rollouts/319002/2026-09/files.json",
-        "curatedCollectionPath": null
+        "curatedCollectionPath": null,
+        "curatedCollectionUrl": null
       },
       "postman": {
         "specName": "Files - Files API Definition",
@@ -3298,5 +3299,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-18T19:52:18.496Z"
+  "updatedAt": "2026-12-21T06:18:30.481Z"
 }
