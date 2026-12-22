@@ -408,7 +408,7 @@
         "rollout": "635",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/CMS/Posts/Rollouts/635/2026-09/posts.json",
-        "blobSha": "52f84a13dac6f29a0cd881ab5417b62883d31768",
+        "blobSha": "03e5a4951aae86f094f11897db1875906102df1c",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CMS/Posts/Rollouts/635/2026-09/posts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -995,7 +995,7 @@
           "424"
         ],
         "specPath": "PublicApiSpecs/CRM/Contacts/Rollouts/321895/2026-09/contacts.json",
-        "blobSha": "9d5857465d75479cfa97b04386d78a7ed238ee90",
+        "blobSha": "d9175938aa8375d6fa19145aca371f22a98e2623",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/CRM/Contacts/Rollouts/321895/2026-09/contacts.json",
         "curatedCollectionPath": null,
         "curatedCollectionUrl": null
@@ -2403,7 +2403,7 @@
         "rollout": "144909",
         "otherRollouts": [],
         "specPath": "PublicApiSpecs/Marketing/Forms/Rollouts/144909/v3/forms.json",
-        "blobSha": "35b0f2e5d9f328d3cb7966945881065f9bdbda44",
+        "blobSha": "685bf340f188ef104e5e072ead5b02a2a7472392",
         "githubUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/PublicApiSpecs/Marketing/Forms/Rollouts/144909/v3/forms.json",
         "curatedCollectionPath": "blicApiSpecs/Marketing/Forms/Rollouts/144909/v3/Collection Directory_Marketing Forms API/Marketing - Forms API Collection.json",
         "curatedCollectionUrl": "https://github.com/hubspotdev/HubSpot-public-api-spec-collection/blob/main/blicApiSpecs/Marketing/Forms/Rollouts/144909/v3/Collection%20Directory_Marketing%20Forms%20API/Marketing%20-%20Forms%20API%20Collection.json"
@@ -3299,5 +3299,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-21T06:18:30.481Z"
+  "updatedAt": "2026-12-22T06:14:43.552Z"
 }
