@@ -3299,5 +3299,5 @@
   ],
   "patchedAt": "2026-07-07T20:30:43.426Z",
   "patchNote": "Manually linked 4 non-conventional collections (Auth/Oauth, Business Units, Communication Preferences/Subscriptions, Webhooks Journal) from collection-overrides.json without re-running the migration.",
-  "updatedAt": "2026-12-24T06:13:18.126Z"
+  "updatedAt": "2026-12-25T06:13:10.279Z"
 }
